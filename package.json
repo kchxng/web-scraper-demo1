@@ -1,0 +1,30 @@
+{
+  "name": "web-scraper-demo1",
+  "version": "1.0.0",
+  "description": "```bash # package.json npx init --y #tsconfig.ts npx tsc --init yarn add axios cheerio csv-writer yarn add -D @types/axios @types/cheerio nodemone ts-node typescript ```",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build":"tsc", 
+    "start:dev":"ts-node src/index.ts",
+    "start:prod":"node dist/index.js",
+    "dev":"nodemon src/index.ts", 
+    "win:start":"node dist/index.js",
+    "win:dev":"nodemon --watch 'src/**/*.ts' --exec 'set NODE_ENV=development && ts-node' src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/axios": "^0.14.4",
+    "@types/cheerio": "^1.0.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "axios": "^1.16.1",
+    "cheerio": "^1.2.0"
+  }
+}
